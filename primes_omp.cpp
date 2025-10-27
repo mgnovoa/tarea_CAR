@@ -18,7 +18,7 @@ bool is_prime(int n) {
  
 
 int main() { 
-    int limit = 400000;
+    int limit = 400000000;
     int count = 0; 
  
 
